@@ -12,11 +12,11 @@
 
 ## 外部规则集缓存
 
-已从参考配置中解析并下载 95 个外部规则集，统一放在 `upstream/`。包括 ACL4SSR、blackmatrix7、MetaCubeX 和本参考仓库的规则文件，覆盖 `.list`、`.yaml`、`.mrs`、`.srs` 等格式。
+已从参考配置中解析并下载 95 个外部规则集，统一整理到 `rule/<category>/`。包括 ACL4SSR、blackmatrix7、MetaCubeX 和本参考仓库的规则文件，覆盖 `.list`、`.yaml`、`.mrs`、`.srs` 等格式。
 
 - URL 清单：`sources/upstream-urls.txt`
 - 下载与校验记录：`sources/upstream-manifest.csv`
-- 本地副本：`upstream/`
+- 本地副本：`rule/<category>/`
 
 重新下载时运行：
 
