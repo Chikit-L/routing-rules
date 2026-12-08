@@ -19,5 +19,7 @@
 | `Download/` | 下载服务 |
 | `Misc/` | 暂未归类的规则 |
 
+根目录的 `AI.list` 和 `Muse.list` 是本仓库的维护真源；与上游同内容的副本已合并，不再重复保存。
+
 分类目录内部保留原始来源路径，规则文件名和来源 URL 可在 `sources/upstream-manifest.csv` 对照。
 

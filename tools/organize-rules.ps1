@@ -41,8 +41,12 @@ if (Test-Path -LiteralPath $manifestPath) {
   foreach ($row in $rows) {
     $uri = [uri]$row.url
     $relative = $uri.AbsolutePath.TrimStart('/')
-    $category = Get-Category ($uri.Host + '/' + $uri.AbsolutePath.TrimStart('/'))
-    $row.local_path = ('rule/{0}/{1}/{2}' -f $category, $uri.Host, $relative)
+    if ($uri.AbsolutePath -match '/rule/(AI|Muse)\.list$') {
+      $row.local_path = ('rule/{0}.list' -f $Matches[1])
+    } else {
+      $category = Get-Category ($uri.Host + '/' + $uri.AbsolutePath.TrimStart('/'))
+      $row.local_path = ('rule/{0}/{1}/{2}' -f $category, $uri.Host, $relative)
+    }
   }
   $rows | Export-Csv -LiteralPath $manifestPath -NoTypeInformation -Encoding utf8
 }
