@@ -8,11 +8,9 @@ Muse:
   behavior: classical
   format: text
   path: ./rule-providers/Muse.list
-  url: https://raw.githubusercontent.com/OWNER/REPO/main/rule/Muse.list
+  url: https://raw.githubusercontent.com/Chikit-L/routing-rules/main/rule/Muse.list
 
 rules:
   - RULE-SET,Muse,AI
 ```
-
-将 `OWNER/REPO` 替换为实际 GitHub 仓库地址。
 
