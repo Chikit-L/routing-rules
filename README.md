@@ -2,7 +2,7 @@
 
 个人自用的代理分流规则仓库。参考 [kenzok8/ruleset](https://github.com/kenzok8/ruleset/tree/22ea6593301d4510d34d364c925a2069a800c338) 的组织方式：
 
-- `rule/` 是跨客户端共享的规则真源；
+- `rule/<类别>/<服务>/<客户端或内核>/<来源>/` 是规则真源与适配文件；
 - `clients/` 按 Loon、Nextin、Android、自用分流和 Shadowrocket 分开；
 - 规则名单与客户端配置分离，避免同一域名在多个 Gist 中重复维护；
 - 需要远程订阅时使用 GitHub raw URL，客户端只负责引用，不负责保存规则内容。
@@ -16,8 +16,8 @@ clients/nextin/       Nextin/Mihomo 适配说明与片段
 clients/android/      Android 客户端适配说明与片段
 clients/self/         自用分流适配说明与片段
 clients/shadowrocket/ Shadowrocket 适配说明与片段
-sources/              原有 Gist 来源登记
-tools/                校验与生成辅助脚本
+sources/              来源登记、下载清单与规则注册表
+tools/                下载、整理、校验辅助脚本
 ```
 
 ## 当前规则
@@ -26,6 +26,8 @@ tools/                校验与生成辅助脚本
 |---|---|
 | `rule/Muse.list` | Muse.ai 主站、Hatch 后端与 Meta 鉴权域名，统一归入 AI |
 | `rule/AI.list` | 其他没有独立规则文件的 AI 服务 |
+
+上游规则集统一收纳在 `rule/` 下，具体来源、客户端、格式和校验值见 [`sources/registry.csv`](sources/registry.csv)。
 
 Muse 当前收录：`muse.ai`、`metaaivm.com`、`hatch-api.meta.ai`、`auth.meta.com`、`meta.graph.meta.com`。
 

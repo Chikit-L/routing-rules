@@ -43,5 +43,16 @@ if (Test-Path -LiteralPath $manifest) {
   Write-Output ("Upstream manifest validation passed: {0} files." -f $rows.Count)
 }
 
+$registryPath = 'sources/registry.csv'
+if (Test-Path -LiteralPath $registryPath) {
+  $registryRows = Import-Csv -LiteralPath $registryPath
+  foreach ($row in $registryRows) {
+    if (-not (Test-Path -LiteralPath $row.path)) {
+      throw "Missing registry path: $($row.path)"
+    }
+  }
+  Write-Output ("Rule registry validation passed: {0} records." -f $registryRows.Count)
+}
+
 Write-Output 'Rule repository validation passed.'
 
