@@ -1,0 +1,12 @@
+# Muse（Meta 旗下的个人 AI Agent）https://muse.ai/
+#
+# 包含主站、Hatch 后端及 Meta 登录/Graph 鉴权精准域名，
+# 避免登录与 API 会话分裂到不同出口 IP，且不波及 Facebook / Instagram 主站。
+#
+# 行为：classical，format: text
+
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN,hatch-api.meta.ai
+DOMAIN,auth.meta.com
+DOMAIN,meta.graph.meta.com

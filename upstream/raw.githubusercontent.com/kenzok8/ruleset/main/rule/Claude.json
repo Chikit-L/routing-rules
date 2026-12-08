@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain": [
+        "servd-anthropic-website.b-cdn.net",
+        "anthropic.com.cdn.cloudflare.net",
+        "anthropic.auth0.com",
+        "anthropic-com.ghost.io",
+        "browser-intake-us5-datadoghq.com",
+        "o1158394.ingest.us.sentry.io"
+      ],
+      "domain_suffix": [
+        "anthropic.com",
+        "anthropic.team",
+        "claude.ai",
+        "claude.com",
+        "claude.app",
+        "claude.dev",
+        "claude.new",
+        "claude.site",
+        "clau.de",
+        "claudeacademy.com",
+        "claudemcpclient.com",
+        "claudemcpcontent.com",
+        "claudepages.dev",
+        "claudestudio.com",
+        "claudeusercontent.com",
+        "chatbotclaude.com",
+        "ant.dev",
+        "antspace.dev",
+        "datadoghq.com",
+        "datadoghq.eu",
+        "sift.com",
+        "siftscience.com"
+      ],
+      "domain_keyword": [
+        "anthropic",
+        "claude"
+      ],
+      "ip_cidr": [
+        "160.79.104.0/23",
+        "153.61.224.0/22",
+        "2607:6bc0::/48"
+      ]
+    }
+  ]
+}
