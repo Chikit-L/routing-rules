@@ -29,30 +29,11 @@ foreach ($line in $expected) {
   }
 }
 
-$manifest = 'sources/upstream-manifest.csv'
-if (Test-Path -LiteralPath $manifest) {
-  $rows = Import-Csv -LiteralPath $manifest
-  foreach ($row in $rows) {
-    if ($row.status -ne 'downloaded') {
-      throw "Upstream download failed: $($row.url)"
-    }
-    if (-not (Test-Path -LiteralPath $row.local_path)) {
-      throw "Missing upstream file: $($row.local_path)"
-    }
-  }
-  Write-Output ("Upstream manifest validation passed: {0} files." -f $rows.Count)
+$ruleFiles = @(Get-ChildItem -LiteralPath 'rule' -Recurse -File | Where-Object { $_.Name -ne 'README.md' })
+foreach ($file in $ruleFiles) {
+  if ($file.Length -eq 0) { throw "Empty rule file: $($file.FullName)" }
 }
-
-$registryPath = 'sources/registry.csv'
-if (Test-Path -LiteralPath $registryPath) {
-  $registryRows = Import-Csv -LiteralPath $registryPath
-  foreach ($row in $registryRows) {
-    if (-not (Test-Path -LiteralPath $row.path)) {
-      throw "Missing registry path: $($row.path)"
-    }
-  }
-  Write-Output ("Rule registry validation passed: {0} records." -f $registryRows.Count)
-}
+Write-Output ("Validated {0} non-empty rule files." -f $ruleFiles.Count)
 
 Write-Output 'Rule repository validation passed.'
 

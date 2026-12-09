@@ -19,7 +19,11 @@
 | `Download/` | 下载服务 |
 | `Misc/` | 暂未归类的规则 |
 
-根目录的 `AI.list` 和 `Muse.list` 是本仓库的维护真源；与上游同内容的副本已合并，不再重复保存。
+根目录的 `AI.list` 和 `Muse.list` 保持现有订阅地址可用。
 
-分类目录内部保留原始来源路径，规则文件名和来源 URL 可在 `sources/upstream-manifest.csv` 对照。
+目录结构：`rule/<类别>/<服务>/<客户端或内核>/<文件>`。
+
+例如：`rule/AI/OpenAI/mihomo/openai-geosite.mrs`。
+
+同一服务的文本规则、Mihomo YAML/MRS 和 sing-box SRS 分别保留。GeoIP 与域名规则通过文件名中的 `geoip`、`geosite` 区分。
 
