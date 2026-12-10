@@ -1,0 +1,20 @@
+# Direct personal rules
+DOMAIN,otheve.beacon.qq.com
+DOMAIN,app-analytics-services.com
+DOMAIN-SUFFIX,103.37.155.60
+DOMAIN,events.mapbox.com
+DOMAIN,clash-static.inbox-staging.supercell.com
+IP-CIDR,103.37.155.60/32
+DOMAIN,103.37.155.60
+DOMAIN,gdfp.gifshow.com
+DOMAIN,tap-snow.cn-beijing.dualstack.log.aliyuncs.com
+DOMAIN-SUFFIX,clashofclans.cn
+DOMAIN,coc-cdn.supercellgame.cn
+DOMAIN-KEYWORD,cloudflare
+DOMAIN-SUFFIX,supercellgame.cn
+DOMAIN-SUFFIX,broker.tplay.qq.com
+DOMAIN-SUFFIX,tplay.qq.com
+DOMAIN-KEYWORD,sogou
+DOMAIN-SUFFIX,jd.com
+DOMAIN-KEYWORD,meituan
+DOMAIN-KEYWORD,baidu

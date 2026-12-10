@@ -1,0 +1,14 @@
+# Reject personal rules
+DOMAIN-KEYWORD,pangolin
+DOMAIN-KEYWORD,pglstatp
+DOMAIN-KEYWORD,adview
+DOMAIN-SUFFIX,gdt.qq.com
+DOMAIN,admusicpic.music.126.net
+DOMAIN,iadmat.nosdn.127.net
+DOMAIN,iadmusicmat.music.126.net
+DOMAIN,iadmusicmatvideo.music.126.net
+DOMAIN-SUFFIX,applovin.com
+DOMAIN-SUFFIX,applvn.com
+DOMAIN-KEYWORD,immersivetranslate
+DOMAIN,quanguo.mygolbs.com
+DOMAIN,cpu-openapi.baidu.com

@@ -1,0 +1,3 @@
+# AutoProxy personal rules
+DOMAIN-KEYWORD,sehuatang
+DOMAIN-SUFFIX,greasyfork.org

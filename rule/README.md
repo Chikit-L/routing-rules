@@ -17,11 +17,20 @@
 | `Proxy/` | 全球代理、非中国和代理媒体规则 |
 | `Commerce/` | Amazon、PayPal 等支付/电商服务 |
 | `Download/` | 下载服务 |
+| `Education/` | 学术与文献 |
+| `Network/` | 网络服务 |
+| `Tools/` | 工具服务 |
+| `Development/` | 开发服务 |
+| `Websites/` | 网站补充 |
 | `Misc/` | 暂未归类的规则 |
 
 根目录的 `AI.list` 和 `Muse.list` 保持现有订阅地址可用。
 
 目录结构：`rule/<类别>/<服务>/<客户端或内核>/<文件>`。
+
+各分类中的 `Custom/shared/` 是多客户端共用的个人补充名单。按实际用途合并域名，客户端配置只负责指定命中后的策略组。
+
+例如：`Media/Emby/shared/Emby.list` 汇集自建 Emby 站点，`Games/Supercell/shared/Supercell.list` 汇集 Supercell 游戏域名；广告、直连、AI、学术及其他用途也分别共用补充名单。地区出口、Apple 更新、国服直连等例外名单应先于通用名单匹配。
 
 例如：`rule/AI/OpenAI/mihomo/openai-geosite.mrs`。
 

@@ -1,0 +1,6 @@
+# Apple personal rules
+DOMAIN-KEYWORD,apple
+DOMAIN-KEYWORD,testflight
+DOMAIN-KEYWORD,icloud
+DOMAIN,beta.apple.com
+DOMAIN,testflight.apple.com
