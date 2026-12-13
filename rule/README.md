@@ -24,7 +24,7 @@
 | `Websites/` | 网站补充 |
 | `Misc/` | 暂未归类的规则 |
 
-根目录的 `AI.list` 和 `Muse.list` 保持现有订阅地址可用。
+根目录 `AI.list` 是通用补充名单；Muse 作为独立规则集保存在 `AI/Muse/shared/Muse.list`。
 
 目录结构：`rule/<类别>/<服务>/<客户端或内核>/<文件>`。
 

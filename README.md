@@ -23,7 +23,7 @@ tools/                规则校验脚本
 
 | 文件 | 作用 |
 |---|---|
-| `rule/Muse.list` | Muse.ai 主站、Hatch 后端与 Meta 鉴权域名，统一归入 AI |
+| `rule/AI/Muse/shared/Muse.list` | Muse.ai 主站、Hatch 后端与 Meta 鉴权域名，统一归入 AI |
 | `rule/AI.list` | 其他没有独立规则文件的 AI 服务 |
 
 规则统一收纳在 `rule/` 下，按类别、服务和客户端格式维护。

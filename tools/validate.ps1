@@ -2,7 +2,7 @@ $ErrorActionPreference = 'Stop'
 
 $required = @(
   'README.md',
-  'rule/Muse.list',
+  'rule/AI/Muse/shared/Muse.list',
   'rule/AI.list',
   'clients/nextin/README.md',
   'clients/shadowrocket/README.md'
@@ -14,7 +14,7 @@ foreach ($path in $required) {
   }
 }
 
-$muse = Get-Content -LiteralPath 'rule/Muse.list'
+$muse = Get-Content -LiteralPath 'rule/AI/Muse/shared/Muse.list'
 $expected = @(
   'DOMAIN-SUFFIX,muse.ai',
   'DOMAIN-SUFFIX,metaaivm.com',
